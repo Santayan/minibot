@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Virtual env
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Config (do not commit API keys)
+config.json
+.env
+.env.local
+# Google OAuth (do not commit)
+client_secret*.json
+google_token.json
+
+# OS
+.DS_Store
+Thumbs.db
